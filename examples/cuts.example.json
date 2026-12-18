@@ -1,0 +1,42 @@
+{
+    "clips": [
+        {
+            "audio": "interview-part1.mp3",
+            "clip": "interview-part1.mp4",
+            "duration_s": 612.4,
+            "keep": [
+                [
+                    0.0,
+                    48.215
+                ],
+                [
+                    49.03,
+                    121.77
+                ],
+                [
+                    122.4,
+                    305.19
+                ]
+            ],
+            "kept_s": 303.74,
+            "removed_s": 308.66
+        },
+        {
+            "audio": "interview-part2.mp3",
+            "clip": "interview-part2.mp4",
+            "duration_s": 480.0,
+            "keep": [
+                [
+                    0.0,
+                    96.5
+                ],
+                [
+                    97.2,
+                    480.0
+                ]
+            ],
+            "kept_s": 479.3,
+            "removed_s": 0.7
+        }
+    ]
+}
