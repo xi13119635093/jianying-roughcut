@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+drafts/
+cuts.json
+*.mp3
+*.wav
+*.mp4
+*.mov
+.DS_Store
